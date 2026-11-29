@@ -1,6 +1,10 @@
 {
-  "lastUpdated": 1795893263056,
+  "lastUpdated": 1795913589814,
   "global": [
+    {
+      "rank": 1,
+      "name": "#SurvivorSeries"
+    },
     {
       "rank": 1,
       "name": "Manchester United"
@@ -83,6 +87,10 @@
     },
     {
       "rank": 2,
+      "name": "#仮面ライダーマイス"
+    },
+    {
+      "rank": 2,
       "name": "#GMMTVStarlympics2026"
     },
     {
@@ -152,6 +160,10 @@
     {
       "rank": 2,
       "name": "#MrFanboyEP10"
+    },
+    {
+      "rank": 3,
+      "name": "#precure"
     },
     {
       "rank": 3,
@@ -239,6 +251,10 @@
     },
     {
       "rank": 4,
+      "name": "#オメガホーン"
+    },
+    {
+      "rank": 4,
       "name": "Michigan"
     },
     {
@@ -319,6 +335,10 @@
     },
     {
       "rank": 5,
+      "name": "#GOJEKDIGOPAYCUMA1000"
+    },
+    {
+      "rank": 5,
       "name": "Man U"
     },
     {
@@ -392,6 +412,10 @@
     {
       "rank": 5,
       "name": "Chelsea"
+    },
+    {
+      "rank": 6,
+      "name": "ハンニンダー"
     },
     {
       "rank": 6,
@@ -476,6 +500,10 @@
     },
     {
       "rank": 7,
+      "name": "ゲームボーイ"
+    },
+    {
+      "rank": 7,
       "name": "#Earthquake"
     },
     {
@@ -533,6 +561,10 @@
     },
     {
       "rank": 8,
+      "name": "UCLA"
+    },
+    {
+      "rank": 8,
       "name": "アニポケ"
     },
     {
@@ -582,6 +614,10 @@
     },
     {
       "rank": 9,
+      "name": "Alaves"
+    },
+    {
+      "rank": 9,
       "name": "#MUFC"
     },
     {
@@ -626,10 +662,6 @@
     },
     {
       "rank": 9,
-      "name": "Alaves"
-    },
-    {
-      "rank": 9,
       "name": "BCスプリント"
     },
     {
@@ -639,6 +671,10 @@
     {
       "rank": 9,
       "name": "KHEMJIRA WELCOME BACK"
+    },
+    {
+      "rank": 10,
+      "name": "Vini"
     },
     {
       "rank": 10,
@@ -734,6 +770,10 @@
     },
     {
       "rank": 11,
+      "name": "イバル様"
+    },
+    {
+      "rank": 11,
       "name": "#الاهلي_التعاون"
     },
     {
@@ -798,6 +838,10 @@
     },
     {
       "rank": 12,
+      "name": "Clemson"
+    },
+    {
+      "rank": 12,
       "name": "#TheGrimLoverEP1"
     },
     {
@@ -855,6 +899,10 @@
     {
       "rank": 12,
       "name": "イタズラ"
+    },
+    {
+      "rank": 13,
+      "name": "まふるさん"
     },
     {
       "rank": 13,
@@ -1015,6 +1063,10 @@
     },
     {
       "rank": 15,
+      "name": "Real Madrid"
+    },
+    {
+      "rank": 15,
       "name": "Ohio State"
     },
     {
@@ -1100,6 +1152,10 @@
     },
     {
       "rank": 16,
+      "name": "Beamer"
+    },
+    {
+      "rank": 16,
       "name": "اليونايتد"
     },
     {
@@ -1154,6 +1210,10 @@
       "rank": 16,
       "name": "トリックオアトリート",
       "highestRank": 14
+    },
+    {
+      "rank": 17,
+      "name": "ライドエグズ"
     },
     {
       "rank": 17,
@@ -1222,6 +1282,10 @@
     {
       "rank": 17,
       "name": "Lavia"
+    },
+    {
+      "rank": 18,
+      "name": "テトリス"
     },
     {
       "rank": 18,
@@ -1295,6 +1359,10 @@
       "rank": 18,
       "name": "ピアノコンサート",
       "highestRank": 18
+    },
+    {
+      "rank": 19,
+      "name": "Estudiantes"
     },
     {
       "rank": 19,
@@ -1391,6 +1459,10 @@
     },
     {
       "rank": 20,
+      "name": "リュウズ"
+    },
+    {
+      "rank": 20,
       "name": "Kyle Whittingham"
     },
     {
@@ -1476,6 +1548,10 @@
     },
     {
       "rank": 21,
+      "name": "しるくさん"
+    },
+    {
+      "rank": 21,
       "name": "QAZI SHINING WITH DIGNITY"
     },
     {
@@ -1549,6 +1625,10 @@
     },
     {
       "rank": 22,
+      "name": "設営完了"
+    },
+    {
+      "rank": 22,
       "name": "SCOUT IS ABSOLUTELY RIGHT"
     },
     {
@@ -1594,6 +1674,10 @@
     {
       "rank": 22,
       "name": "NUNEW 2ND CON DAY1"
+    },
+    {
+      "rank": 23,
+      "name": "Mourinho"
     },
     {
       "rank": 23,
@@ -1678,6 +1762,10 @@
     },
     {
       "rank": 24,
+      "name": "ティグ兄"
+    },
+    {
+      "rank": 24,
       "name": "PUBG Mobile"
     },
     {
@@ -1728,6 +1816,10 @@
       "rank": 24,
       "name": "ユージーン",
       "highestRank": 24
+    },
+    {
+      "rank": 25,
+      "name": "イバル閣下"
     },
     {
       "rank": 25,
@@ -1796,6 +1888,10 @@
     },
     {
       "rank": 26,
+      "name": "マコトジュエル"
+    },
+    {
+      "rank": 26,
       "name": "Callum Wilson"
     },
     {
@@ -1854,6 +1950,10 @@
       "rank": 26,
       "name": "SAMA SAMA BINIYAHENG PINAS",
       "highestRank": 26
+    },
+    {
+      "rank": 27,
+      "name": "シードエグズ"
     },
     {
       "rank": 27,
@@ -1938,6 +2038,10 @@
     },
     {
       "rank": 28,
+      "name": "あと4つ"
+    },
+    {
+      "rank": 28,
       "name": "Bo Jackson"
     },
     {
@@ -2011,6 +2115,10 @@
     },
     {
       "rank": 29,
+      "name": "Mizzou"
+    },
+    {
+      "rank": 29,
       "name": "Buckeyes"
     },
     {
@@ -2072,6 +2180,10 @@
     {
       "rank": 29,
       "name": "リサマル"
+    },
+    {
+      "rank": 30,
+      "name": "Abel Ferreira"
     },
     {
       "rank": 30,
@@ -2194,6 +2306,10 @@
     },
     {
       "rank": 2,
+      "name": "PPP FAMILY FIGHTING"
+    },
+    {
+      "rank": 2,
       "name": "#TheGrimLoverEP1"
     },
     {
@@ -2239,6 +2355,10 @@
     {
       "rank": 2,
       "name": "KHEMJIRA WELCOME BACK"
+    },
+    {
+      "rank": 3,
+      "name": "#RegalosxKengNamping"
     },
     {
       "rank": 3,
@@ -2291,6 +2411,10 @@
     {
       "rank": 3,
       "name": "#PoliceinLoveEP8"
+    },
+    {
+      "rank": 4,
+      "name": "KNP WITH REGALOS"
     },
     {
       "rank": 4,
@@ -2350,6 +2474,10 @@
     },
     {
       "rank": 5,
+      "name": "#LingOrm1stFanconInMacao"
+    },
+    {
+      "rank": 5,
       "name": "SKYNANI SMYLENEONA FAMTASTIC"
     },
     {
@@ -2398,6 +2526,10 @@
     },
     {
       "rank": 6,
+      "name": "PERTHSANTA DOMIIA FAMIGNITE"
+    },
+    {
+      "rank": 6,
       "name": "LYKN LYKYOU UNITED"
     },
     {
@@ -2438,11 +2570,11 @@
     },
     {
       "rank": 7,
-      "name": "MIES CHEER JUNIORMARK JUMMO"
+      "name": "WILLIAMEST WESLEY RACE ON"
     },
     {
       "rank": 7,
-      "name": "PPP FAMILY FIGHTING"
+      "name": "MIES CHEER JUNIORMARK JUMMO"
     },
     {
       "rank": 7,
@@ -2590,11 +2722,15 @@
     },
     {
       "rank": 10,
-      "name": "GEMINIFOURTH KEEP FIGHTING"
+      "name": "#TimelessJARINYAxTTP"
     },
     {
       "rank": 10,
       "name": "JSCEAN GO ON STP2026"
+    },
+    {
+      "rank": 10,
+      "name": "GEMINIFOURTH KEEP FIGHTING"
     },
     {
       "rank": 10,
@@ -2651,10 +2787,6 @@
     {
       "rank": 10,
       "name": "PERTHSANTA RALPHS CLUB POPUP"
-    },
-    {
-      "rank": 11,
-      "name": "WILLIAMEST WESLEY RACE ON"
     },
     {
       "rank": 11,
@@ -2762,10 +2894,6 @@
     },
     {
       "rank": 13,
-      "name": "PERTHSANTA DOMIIA FAMIGNITE"
-    },
-    {
-      "rank": 13,
       "name": "GET GLOWING With JamesSu"
     },
     {
@@ -2814,6 +2942,10 @@
     },
     {
       "rank": 14,
+      "name": "HAPPY NOZ HAPPY BINT"
+    },
+    {
+      "rank": 14,
       "name": "FORCEBOOK MAFOX 9FB12 SUZA"
     },
     {
@@ -2835,6 +2967,10 @@
     {
       "rank": 14,
       "name": "Dexx"
+    },
+    {
+      "rank": 15,
+      "name": "EARLY X MAS WITH TEETEEPOR"
     },
     {
       "rank": 15,
@@ -2943,6 +3079,10 @@
     },
     {
       "rank": 17,
+      "name": "TLE THE STORY OF PRETEND"
+    },
+    {
+      "rank": 17,
       "name": "CLOVER GROWING TOGETHER"
     },
     {
@@ -2971,11 +3111,11 @@
     },
     {
       "rank": 18,
-      "name": "RUANGSANG FAM READY FOR FUN"
+      "name": "JJJFAM EAGLE POWER"
     },
     {
       "rank": 18,
-      "name": "JJJFAM EAGLE POWER"
+      "name": "RUANGSANG FAM READY FOR FUN"
     },
     {
       "rank": 18,
@@ -3028,10 +3168,6 @@
     {
       "rank": 19,
       "name": "THE CROW CLUB AT SIAM"
-    },
-    {
-      "rank": 19,
-      "name": "KNP WITH REGALOS"
     },
     {
       "rank": 19,
@@ -3151,6 +3287,10 @@
     },
     {
       "rank": 22,
+      "name": "CL DESTINY GRAND OPENING"
+    },
+    {
+      "rank": 22,
       "name": "LOVE ON HIRE FIGHT FOR HER"
     },
     {
@@ -3204,6 +3344,10 @@
     {
       "rank": 22,
       "name": "GULF​ X​ VIF​ IN​ CHIANG MAI"
+    },
+    {
+      "rank": 23,
+      "name": "DEWTEE RENJIN CHEERS"
     },
     {
       "rank": 23,
@@ -3385,6 +3529,10 @@
     },
     {
       "rank": 26,
+      "name": "Goodbye Police in Love"
+    },
+    {
+      "rank": 26,
       "name": "CLOVER RACE TO VICTORY"
     },
     {
@@ -3434,6 +3582,10 @@
     },
     {
       "rank": 27,
+      "name": "TIPRACHALUNAR LUV POWER 14"
+    },
+    {
+      "rank": 27,
       "name": "WINNY WINNER"
     },
     {
@@ -3471,7 +3623,7 @@
     },
     {
       "rank": 28,
-      "name": "TLE THE STORY OF PRETEND"
+      "name": "JOONG DUNK JAIDEE SPORTS DAY"
     },
     {
       "rank": 28,
@@ -3527,6 +3679,10 @@
     },
     {
       "rank": 29,
+      "name": "MILKLOVE MUVMUV FUNTASTIC"
+    },
+    {
+      "rank": 29,
       "name": "Big 4"
     },
     {
@@ -3576,6 +3732,10 @@
     {
       "rank": 29,
       "name": "ALL THE WAY TO AOU 2M IG"
+    },
+    {
+      "rank": 30,
+      "name": "ENGFA ALL ROUNDER29"
     },
     {
       "rank": 30,
@@ -3777,6 +3937,10 @@
     },
     {
       "rank": 6,
+      "name": "JOONG DUNK JAIDEE SPORTS DAY"
+    },
+    {
+      "rank": 6,
       "name": "GEMINIFOURTH KEEP FIGHTING"
     },
     {
@@ -3833,7 +3997,7 @@
     },
     {
       "rank": 7,
-      "name": "JOONG DUNK JAIDEE SPORTS DAY"
+      "name": "#LingOrm1stFanconInMacao"
     },
     {
       "rank": 7,
@@ -3889,11 +4053,11 @@
     },
     {
       "rank": 8,
-      "name": "TIPRACHALUNAR LUV POWER 14"
+      "name": "SEAKEEN NOOONG PLAY TO WIN"
     },
     {
       "rank": 8,
-      "name": "SEAKEEN NOOONG PLAY TO WIN"
+      "name": "TIPRACHALUNAR LUV POWER 14"
     },
     {
       "rank": 8,
@@ -3945,10 +4109,6 @@
     },
     {
       "rank": 9,
-      "name": "#LingOrm1stFanconInMacao"
-    },
-    {
-      "rank": 9,
       "name": "Black Friday"
     },
     {
@@ -3993,6 +4153,10 @@
     },
     {
       "rank": 11,
+      "name": "#NamtanFilm"
+    },
+    {
+      "rank": 11,
       "name": "TTP TWINKLE LIGHTS"
     },
     {
@@ -4009,7 +4173,7 @@
     },
     {
       "rank": 12,
-      "name": "#NamtanFilm"
+      "name": "#PUREFLOW_IN_SINGAPORE"
     },
     {
       "rank": 12,
@@ -4073,7 +4237,7 @@
     },
     {
       "rank": 14,
-      "name": "#PUREFLOW_IN_SINGAPORE"
+      "name": "#AFASG26"
     },
     {
       "rank": 14,
@@ -4101,6 +4265,10 @@
     },
     {
       "rank": 15,
+      "name": "LYKN LYKYOU UNITED"
+    },
+    {
+      "rank": 15,
       "name": "MILKLOVE MUVMUV FUNTASTIC"
     },
     {
@@ -4125,7 +4293,7 @@
     },
     {
       "rank": 16,
-      "name": "#AFASG26"
+      "name": "EARLY X MAS WITH TEETEEPOR"
     },
     {
       "rank": 16,
@@ -4177,7 +4345,7 @@
     },
     {
       "rank": 18,
-      "name": "LYKN LYKYOU UNITED"
+      "name": "Xreal Aura"
     },
     {
       "rank": 18,
@@ -4210,6 +4378,10 @@
     {
       "rank": 18,
       "name": "LAVOJOY TONE UP X EMI"
+    },
+    {
+      "rank": 19,
+      "name": "SKYNANI SMYLENEONA FAMTASTIC"
     },
     {
       "rank": 19,
@@ -4249,7 +4421,7 @@
     },
     {
       "rank": 20,
-      "name": "EARLY X MAS WITH TEETEEPOR"
+      "name": "MIES CHEER JUNIORMARK JUMMO"
     },
     {
       "rank": 20,
@@ -4294,7 +4466,7 @@
     },
     {
       "rank": 22,
-      "name": "SKYNANI SMYLENEONA FAMTASTIC"
+      "name": "Brentford"
     },
     {
       "rank": 22,
@@ -4314,11 +4486,7 @@
     },
     {
       "rank": 23,
-      "name": "MIES CHEER JUNIORMARK JUMMO"
-    },
-    {
-      "rank": 23,
-      "name": "Xreal Aura"
+      "name": "JASPER FLAREY RUNSHINE"
     },
     {
       "rank": 23,
@@ -4343,6 +4511,10 @@
     {
       "rank": 23,
       "name": "Chelsea"
+    },
+    {
+      "rank": 24,
+      "name": "NANONJACKIE BESTIES GAME ON"
     },
     {
       "rank": 24,
@@ -4382,11 +4554,11 @@
     },
     {
       "rank": 25,
-      "name": "Man Utd"
+      "name": "CHEER UP NYCHAPRIM"
     },
     {
       "rank": 25,
-      "name": "Brentford"
+      "name": "Man Utd"
     },
     {
       "rank": 25,
@@ -4407,6 +4579,10 @@
     {
       "rank": 25,
       "name": "SAFU"
+    },
+    {
+      "rank": 26,
+      "name": "LUKEMICK LOVE IN PLAY"
     },
     {
       "rank": 26,
@@ -4456,6 +4632,10 @@
     },
     {
       "rank": 28,
+      "name": "the grim lover opens the gate"
+    },
+    {
+      "rank": 28,
       "name": "Amorim"
     },
     {
@@ -4485,7 +4665,7 @@
     },
     {
       "rank": 29,
-      "name": "NANONJACKIE BESTIES GAME ON"
+      "name": "EARTHMIX STW HOOREY HAHA"
     },
     {
       "rank": 29,
@@ -4521,7 +4701,7 @@
     },
     {
       "rank": 30,
-      "name": "JASPER FLAREY RUNSHINE"
+      "name": "BOUNPREM PAODY SHADOW EAGLE"
     },
     {
       "rank": 30,
