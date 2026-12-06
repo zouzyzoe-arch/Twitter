@@ -1,6 +1,10 @@
 {
-  "lastUpdated": 1796504357192,
+  "lastUpdated": 1796522696815,
   "global": [
+    {
+      "rank": 1,
+      "name": "メシアガレイド"
+    },
     {
       "rank": 1,
       "name": "Wake Forest"
@@ -95,15 +99,19 @@
     },
     {
       "rank": 2,
+      "name": "Texas"
+    },
+    {
+      "rank": 2,
+      "name": "#仮面ライダーマイス"
+    },
+    {
+      "rank": 2,
       "name": "Miami"
     },
     {
       "rank": 2,
       "name": "#NariShaktiKoAdhikar"
-    },
-    {
-      "rank": 2,
-      "name": "#仮面ライダーマイス"
     },
     {
       "rank": 2,
@@ -179,15 +187,19 @@
     },
     {
       "rank": 3,
+      "name": "#オメガホーン"
+    },
+    {
+      "rank": 3,
+      "name": "#precure"
+    },
+    {
+      "rank": 3,
       "name": "Drake"
     },
     {
       "rank": 3,
       "name": "#DhanyawadModiJi"
-    },
-    {
-      "rank": 3,
-      "name": "#precure"
     },
     {
       "rank": 3,
@@ -275,15 +287,15 @@
     },
     {
       "rank": 4,
+      "name": "キキコト"
+    },
+    {
+      "rank": 4,
       "name": "Fortnite"
     },
     {
       "rank": 4,
       "name": "#誕生日当てます"
-    },
-    {
-      "rank": 4,
-      "name": "#オメガホーン"
     },
     {
       "rank": 4,
@@ -455,11 +467,15 @@
     },
     {
       "rank": 6,
-      "name": "#رؤية_قيادة_طاقة_وطن"
+      "name": "Georgia"
     },
     {
       "rank": 6,
       "name": "Kirby"
+    },
+    {
+      "rank": 6,
+      "name": "#رؤية_قيادة_طاقة_وطن"
     },
     {
       "rank": 6,
@@ -548,6 +564,10 @@
     },
     {
       "rank": 7,
+      "name": "#GOJEKMULAI1000DIGOPAY"
+    },
+    {
+      "rank": 7,
       "name": "Mario Cristobal"
     },
     {
@@ -617,6 +637,10 @@
     },
     {
       "rank": 8,
+      "name": "イバル様"
+    },
+    {
+      "rank": 8,
       "name": "Gavi"
     },
     {
@@ -675,6 +699,10 @@
       "rank": 8,
       "name": "#BornToBeNuNewConcertD1",
       "highestRank": 5
+    },
+    {
+      "rank": 9,
+      "name": "Arch"
     },
     {
       "rank": 9,
@@ -743,6 +771,10 @@
     {
       "rank": 9,
       "name": "KHEMJIRA WELCOME BACK"
+    },
+    {
+      "rank": 10,
+      "name": "#WilliamEstConcertD2"
     },
     {
       "rank": 10,
@@ -858,10 +890,6 @@
     },
     {
       "rank": 11,
-      "name": "イバル様"
-    },
-    {
-      "rank": 11,
       "name": "#الاهلي_التعاون"
     },
     {
@@ -923,6 +951,10 @@
     {
       "rank": 11,
       "name": "あなたの運勢"
+    },
+    {
+      "rank": 12,
+      "name": "WILLIAMEST REIGN TOGETHER"
     },
     {
       "rank": 12,
@@ -995,6 +1027,10 @@
     {
       "rank": 12,
       "name": "イタズラ"
+    },
+    {
+      "rank": 13,
+      "name": "土砂降り"
     },
     {
       "rank": 13,
@@ -1175,6 +1211,10 @@
     },
     {
       "rank": 15,
+      "name": "不可思議"
+    },
+    {
+      "rank": 15,
       "name": "#WettenDass"
     },
     {
@@ -1272,6 +1312,10 @@
     },
     {
       "rank": 16,
+      "name": "線状降水帯"
+    },
+    {
+      "rank": 16,
       "name": "ACC Championship"
     },
     {
@@ -1338,6 +1382,10 @@
       "rank": 16,
       "name": "トリックオアトリート",
       "highestRank": 14
+    },
+    {
+      "rank": 17,
+      "name": "しるくさん"
     },
     {
       "rank": 17,
@@ -1506,6 +1554,10 @@
     },
     {
       "rank": 19,
+      "name": "Asians"
+    },
+    {
+      "rank": 19,
       "name": "Gio Lopez"
     },
     {
@@ -1611,6 +1663,10 @@
     },
     {
       "rank": 20,
+      "name": "Miku"
+    },
+    {
+      "rank": 20,
       "name": "Adeyemi"
     },
     {
@@ -1712,10 +1768,6 @@
     },
     {
       "rank": 21,
-      "name": "しるくさん"
-    },
-    {
-      "rank": 21,
       "name": "QAZI SHINING WITH DIGNITY"
     },
     {
@@ -1789,6 +1841,10 @@
     },
     {
       "rank": 22,
+      "name": "ギャバン"
+    },
+    {
+      "rank": 22,
       "name": "Fenerbahçe"
     },
     {
@@ -1842,6 +1898,10 @@
     {
       "rank": 22,
       "name": "NUNEW 2ND CON DAY1"
+    },
+    {
+      "rank": 23,
+      "name": "ニチアサ"
     },
     {
       "rank": 23,
@@ -1935,6 +1995,10 @@
       "rank": 23,
       "name": "はろうぃん",
       "highestRank": 23
+    },
+    {
+      "rank": 24,
+      "name": "ハンターバトル"
     },
     {
       "rank": 24,
@@ -2080,6 +2144,10 @@
     },
     {
       "rank": 26,
+      "name": "エリザさん"
+    },
+    {
+      "rank": 26,
       "name": "Fort Hood"
     },
     {
@@ -2150,6 +2218,10 @@
       "rank": 26,
       "name": "SAMA SAMA BINIYAHENG PINAS",
       "highestRank": 26
+    },
+    {
+      "rank": 27,
+      "name": "バーサー"
     },
     {
       "rank": 27,
@@ -2246,6 +2318,10 @@
     },
     {
       "rank": 28,
+      "name": "Sark"
+    },
+    {
+      "rank": 28,
       "name": "Amosov"
     },
     {
@@ -2331,6 +2407,10 @@
     },
     {
       "rank": 29,
+      "name": "不要不急の外出"
+    },
+    {
+      "rank": 29,
       "name": "Luke Riley"
     },
     {
@@ -2404,6 +2484,10 @@
     {
       "rank": 29,
       "name": "リサマル"
+    },
+    {
+      "rank": 30,
+      "name": "私の同居相手"
     },
     {
       "rank": 30,
@@ -2482,6 +2566,10 @@
   "thailand": [
     {
       "rank": 1,
+      "name": "#WilliamEstConcertD1"
+    },
+    {
+      "rank": 1,
       "name": "#BTS_WORLDTOUR_BANGKOK_DAY2"
     },
     {
@@ -2546,7 +2634,7 @@
     },
     {
       "rank": 2,
-      "name": "#WilliamEstConcertD1"
+      "name": "#HappyBUSDAY2026_D1"
     },
     {
       "rank": 2,
@@ -2603,10 +2691,6 @@
     {
       "rank": 2,
       "name": "KHEMJIRA WELCOME BACK"
-    },
-    {
-      "rank": 3,
-      "name": "#HappyBUSDAY2026_D1"
     },
     {
       "rank": 3,
@@ -2667,6 +2751,10 @@
     {
       "rank": 3,
       "name": "#PoliceinLoveEP8"
+    },
+    {
+      "rank": 4,
+      "name": "#LoversAndGangstersEP6"
     },
     {
       "rank": 4,
@@ -2735,6 +2823,10 @@
     {
       "rank": 4,
       "name": "#EnchantedFest2026xBUS"
+    },
+    {
+      "rank": 5,
+      "name": "#OrmSMILEwithB03X"
     },
     {
       "rank": 5,
@@ -2850,6 +2942,10 @@
     },
     {
       "rank": 7,
+      "name": "FORCEBOOK LAG EP6"
+    },
+    {
+      "rank": 7,
       "name": "OXYTOXIN CASTING CALL"
     },
     {
@@ -2899,6 +2995,10 @@
     {
       "rank": 7,
       "name": "#ProjectAlphaNewClanEP3"
+    },
+    {
+      "rank": 8,
+      "name": "CL BIRTHDAY IN PHUKET D1"
     },
     {
       "rank": 8,
@@ -2982,6 +3082,10 @@
     },
     {
       "rank": 9,
+      "name": "ORM BA LEAPMOTOR B0ЗХ"
+    },
+    {
+      "rank": 9,
       "name": "Whalien 52"
     },
     {
@@ -3023,6 +3127,10 @@
     {
       "rank": 9,
       "name": "#DAOUOFFROADHALLOWEEND2"
+    },
+    {
+      "rank": 10,
+      "name": "LINGLING WM AT SIAM CENTER"
     },
     {
       "rank": 10,
@@ -3099,6 +3207,10 @@
     {
       "rank": 10,
       "name": "PERTHSANTA RALPHS CLUB POPUP"
+    },
+    {
+      "rank": 11,
+      "name": "3YEARS WITH BUS"
     },
     {
       "rank": 11,
@@ -3218,10 +3330,6 @@
     },
     {
       "rank": 13,
-      "name": "ORM BA LEAPMOTOR B0ЗХ"
-    },
-    {
-      "rank": 13,
       "name": "RYUPAT JOY OF GIVING"
     },
     {
@@ -3278,7 +3386,7 @@
     },
     {
       "rank": 14,
-      "name": "LINGLING WM AT SIAM CENTER"
+      "name": "ROBINSON AYUTTHAYA X PUINOON"
     },
     {
       "rank": 14,
@@ -3314,7 +3422,7 @@
     },
     {
       "rank": 15,
-      "name": "3YEARS WITH BUS"
+      "name": "JOONG DUNK JAIDEE IN HONG KONG"
     },
     {
       "rank": 15,
@@ -3386,6 +3494,10 @@
     },
     {
       "rank": 16,
+      "name": "ENGFA HAPPINESS SEASON06"
+    },
+    {
+      "rank": 16,
       "name": "POLCA FAMILY IN BERLIN"
     },
     {
@@ -3439,6 +3551,10 @@
     },
     {
       "rank": 17,
+      "name": "RADIANT WISHES CHARLOTTE06"
+    },
+    {
+      "rank": 17,
       "name": "MELODY OF SECRETS 1YEAR"
     },
     {
@@ -3476,6 +3592,10 @@
     {
       "rank": 17,
       "name": "UHR THE RULES BEGIN"
+    },
+    {
+      "rank": 18,
+      "name": "tle pretend press tour d2"
     },
     {
       "rank": 18,
@@ -3543,6 +3663,10 @@
     },
     {
       "rank": 19,
+      "name": "fresh lab with zee pruk"
+    },
+    {
+      "rank": 19,
       "name": "#est_rvp"
     },
     {
@@ -3588,6 +3712,10 @@
     {
       "rank": 19,
       "name": "GULF CLUB 2026 IS CALLING"
+    },
+    {
+      "rank": 20,
+      "name": "HAPPY 24TH REBECCA DAY"
     },
     {
       "rank": 20,
@@ -3683,6 +3811,10 @@
     },
     {
       "rank": 22,
+      "name": "BEE CHENG HIANG X LINGLING"
+    },
+    {
+      "rank": 22,
       "name": "#RENJIN"
     },
     {
@@ -3748,6 +3880,10 @@
     {
       "rank": 22,
       "name": "GULF​ X​ VIF​ IN​ CHIANG MAI"
+    },
+    {
+      "rank": 23,
+      "name": "BECOMES A FANBOY OF JAPAN"
     },
     {
       "rank": 23,
@@ -3819,6 +3955,10 @@
     },
     {
       "rank": 24,
+      "name": "orm always great to be here"
+    },
+    {
+      "rank": 24,
       "name": "#THAIchayanon"
     },
     {
@@ -3873,6 +4013,10 @@
       "rank": 24,
       "name": "TONLIEW WITH NIYOMJEANS",
       "highestRank": 9
+    },
+    {
+      "rank": 25,
+      "name": "PHUWIN WITH IMPERIAL"
     },
     {
       "rank": 25,
@@ -3957,6 +4101,10 @@
     },
     {
       "rank": 26,
+      "name": "WE LOVE YOU RENJUN"
+    },
+    {
+      "rank": 26,
       "name": "#HEARTchuthiwat"
     },
     {
@@ -4015,6 +4163,10 @@
       "rank": 26,
       "name": "MUAN JAI WITH TRE PERFECTA",
       "highestRank": 14
+    },
+    {
+      "rank": 27,
+      "name": "YOU DID WELL RENJUN"
     },
     {
       "rank": 27,
@@ -4127,6 +4279,10 @@
     },
     {
       "rank": 29,
+      "name": "knp here at central"
+    },
+    {
+      "rank": 29,
       "name": "#พ้อกสีเพทเห็นเพทโฮ่งนะคะ"
     },
     {
@@ -4188,6 +4344,10 @@
     {
       "rank": 29,
       "name": "ALL THE WAY TO AOU 2M IG"
+    },
+    {
+      "rank": 30,
+      "name": "MXBS CENTRAL RAMA 2 LIGHT UP"
     },
     {
       "rank": 30,
@@ -4637,6 +4797,10 @@
     },
     {
       "rank": 9,
+      "name": "Stake"
+    },
+    {
+      "rank": 9,
       "name": "Fortnite"
     },
     {
@@ -4654,6 +4818,10 @@
     {
       "rank": 9,
       "name": "KHEMJIRA FOREVER EP1"
+    },
+    {
+      "rank": 10,
+      "name": "BECOMES A FANBOY OF JAPAN"
     },
     {
       "rank": 10,
@@ -4697,6 +4865,10 @@
     },
     {
       "rank": 11,
+      "name": "BEE CHENG HIANG X LINGLING"
+    },
+    {
+      "rank": 11,
       "name": "Bitcoin"
     },
     {
@@ -4725,7 +4897,7 @@
     },
     {
       "rank": 12,
-      "name": "BECOMES A FANBOY OF JAPAN"
+      "name": "orm always great to be here"
     },
     {
       "rank": 12,
@@ -4773,10 +4945,6 @@
     },
     {
       "rank": 13,
-      "name": "BEE CHENG HIANG X LINGLING"
-    },
-    {
-      "rank": 13,
       "name": "#afasupportracistpapergames"
     },
     {
@@ -4798,10 +4966,6 @@
     {
       "rank": 13,
       "name": "FORCEBOOK LAG EP1"
-    },
-    {
-      "rank": 14,
-      "name": "orm always great to be here"
     },
     {
       "rank": 14,
@@ -4873,6 +5037,10 @@
     },
     {
       "rank": 16,
+      "name": "CL BIRTHDAY IN PHUKET D1"
+    },
+    {
+      "rank": 16,
       "name": "TFO RAINY RELOVE"
     },
     {
@@ -4901,7 +5069,7 @@
     },
     {
       "rank": 17,
-      "name": "Stake"
+      "name": "THE GRIM LOVER CHAPTER 2"
     },
     {
       "rank": 17,
@@ -4934,10 +5102,6 @@
     {
       "rank": 17,
       "name": "Third and Wan"
-    },
-    {
-      "rank": 18,
-      "name": "THE GRIM LOVER CHAPTER 2"
     },
     {
       "rank": 18,
@@ -4978,6 +5142,10 @@
     {
       "rank": 18,
       "name": "LAVOJOY TONE UP X EMI"
+    },
+    {
+      "rank": 19,
+      "name": "FORCEBOOK LAG EP6"
     },
     {
       "rank": 19,
@@ -5029,7 +5197,7 @@
     },
     {
       "rank": 20,
-      "name": "CL BIRTHDAY IN PHUKET D1"
+      "name": "LINGLING WM AT SIAM CENTER"
     },
     {
       "rank": 20,
@@ -5062,6 +5230,10 @@
     {
       "rank": 20,
       "name": "Rogers"
+    },
+    {
+      "rank": 21,
+      "name": "Satoshi"
     },
     {
       "rank": 21,
@@ -5118,7 +5290,7 @@
     },
     {
       "rank": 23,
-      "name": "FORCEBOOK LAG EP6"
+      "name": "Carrington"
     },
     {
       "rank": 23,
@@ -5150,7 +5322,7 @@
     },
     {
       "rank": 24,
-      "name": "LINGLING WM AT SIAM CENTER"
+      "name": "Tzuyu"
     },
     {
       "rank": 24,
@@ -5198,7 +5370,7 @@
     },
     {
       "rank": 25,
-      "name": "Satoshi"
+      "name": "Texas"
     },
     {
       "rank": 25,
@@ -5234,6 +5406,10 @@
     },
     {
       "rank": 26,
+      "name": "Elias"
+    },
+    {
+      "rank": 26,
       "name": "Star Wars"
     },
     {
@@ -5263,7 +5439,7 @@
     },
     {
       "rank": 27,
-      "name": "Tzuyu"
+      "name": "Macca"
     },
     {
       "rank": 27,
@@ -5293,6 +5469,10 @@
       "rank": 27,
       "name": "Jinki",
       "highestRank": 27
+    },
+    {
+      "rank": 28,
+      "name": "Rosie"
     },
     {
       "rank": 28,
@@ -5334,6 +5514,10 @@
       "rank": 28,
       "name": "jeonghan",
       "highestRank": 28
+    },
+    {
+      "rank": 29,
+      "name": "Saylor"
     },
     {
       "rank": 29,
@@ -5381,7 +5565,7 @@
     },
     {
       "rank": 30,
-      "name": "Carrington"
+      "name": "Old Trafford"
     },
     {
       "rank": 30,
